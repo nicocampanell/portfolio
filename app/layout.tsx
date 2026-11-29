@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { Analytics } from "@vercel/analytics/next";
 import { Cursor } from "@/components/Cursor";
 import { DevToolbar } from "@/components/DevToolbar";
 import "./globals.css";
@@ -60,6 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {children}
         <Cursor />
         <DevToolbar />
+        <Analytics />
       </body>
     </html>
   );
